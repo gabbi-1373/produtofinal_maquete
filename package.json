@@ -1,0 +1,22 @@
+{
+  "name": "produtofinal_maquete",
+  "version": "1.0.0",
+  "description": "Repositório para criação do site de alugar bicicletas para o produto integrador da jornada Smart Atlântida.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabbi-1373/produtofinal_maquete.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gabbi-1373/produtofinal_maquete/issues"
+  },
+  "homepage": "https://github.com/gabbi-1373/produtofinal_maquete#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
